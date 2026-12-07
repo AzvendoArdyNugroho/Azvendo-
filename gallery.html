@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri & Kontak - Azvendo Ardy Nugroho</title>
+    <link rel="stylesheet" href="tes3.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="brand"><h1>XI TKJ 1 - Azvendo</h1></div>
+            <nav class="menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About me</a></li>
+                    <li><a href="skill.html">Skill</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container" style="margin-top: 120px;">
+        <section class="content-section">
+            <h2>Galeri & Aksi</h2>
+            <p class="section-desc">Dokumentasi video dan momen seru :</p>
+
+            <div class="video-container mb-30">
+                <h3 class="gallery-title">🎥 Video Aksi Azvendo</h3>
+                <video width="100%" controls class="custom-video">
+                    <source src="aksi_azvendo.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung pemutar video.
+                </video>
+            </div>
+
+            <h3 class="gallery-title" style="margin-top: 40px;">💌 Mari Berkenalan</h3>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nama:</label>
+                    <input type="text" id="name" name="name" placeholder="Masukkan nama Anda">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="email@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Jenis Kelamin:</label><br>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male" class="inline-label">Laki-laki</label> &nbsp;&nbsp;
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female" class="inline-label">Perempuan</label>
+                </div>
+
+                <div class="form-group">
+                    <label>Ciri khas:</label><br>
+                    <input type="checkbox" id="friendly" name="criteria" value="friendly">
+                    <label for="friendly" class="inline-label">Ramah</label><br>
+                    <input type="checkbox" id="handsome" name="criteria" value="handsome">
+                    <label for="handsome" class="inline-label">Cakep</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="photo">Upload Foto:</label>
+                    <input type="file" id="photo" name="photo" accept="image/*">
+                </div>
+
+                <div class="form-group">
+                    <label for="tempat">Tempat Lahir</label>
+                    <select id="tempat" name="tempat">
+                        <option value="">Pilih</option>
+                        <option value="blitar">Blitar</option>
+                        <option value="malang">Malang</option>
+                        <option value="surabaya">Surabaya</option>
+                        <option value="jakarta">Jakarta</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="tanggal_lahir">Tanggal Lahir</label>
+                    <input type="date" id="tanggal_lahir" name="tanggal_lahir">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Pesan:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tulis pesan..."></textarea>
+                </div>
+
+                <input type="submit" value="Kirim Pesan" class="submit-btn">
+            </form>
+        </section>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p class="footer-title">Website Sederhana — Azvendo Ardy Nugroho</p>
+            <p class="footer-desc">Dibuat dengan semangat belajar dan kreativitas tinggi di XI TKJ 1 SMKN 1 Nglegok.</p>
+            
+            <div class="footer-links">
+                <a href="about.html">About me</a>
+                <a href="skill.html">Skill</a>
+                <a href="experience.html">Experience</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div class="social-section">
+                <h4>Kontak & Sosial Media</h4>
+                <div class="social-icons">
+                    <a href="https://instagram.com/its.sahril?mdxt=dzdqcHU2N2RzaDd4" target="_blank"><img src="ig no bg.png.png" alt="Instagram" onerror="this.src='https://via.placeholder.com/35?text=IG'"></a>
+                    <a href="https://wa.me/6289646534499" target="_blank"><img src="wa no bg.png.png" alt="WhatsApp" onerror="this.src='https://via.placeholder.com/35?text=WA'"></a>
+                    <a href="https://www.tiktok.com/@sahril.isthekey?_r=1&_t=ZS-9AX7QHjTohw" target="_blank"><img src="tiktok.png" alt="TikTok" onerror="this.src='https://via.placeholder.com/35?text=TT'"></a>
+                </div>
+            </div>
+
+            <div class="map-section">
+                <h4>Rumah Saya</h4>
+                <p>
+                    <a href="https://maps.app.goo.gl/4XwSjnDsv1kvrWcXA?g_st=ac" target="_blank" class="map-link">📍Terex Cell</a>
+                </p>
+            </div>
+
+            <hr class="footer-divider">
+            <p class="footer-copy">&copy; 2026 Azvendo Ardy Nugroho. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+                </html>
