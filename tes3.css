@@ -131,3 +131,12 @@ a:focus-visible, button:focus-visible, .submit-btn:focus-visible { outline: 3px 
 /* Container yang berada tepat di bawah hero (halaman Home) */
 .container.after-hero { margin-top: 40px !important; }
 
+/* ===== GALERI FOTO ===== */
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+.photo-card { background: #f8fafc; border: 1px solid var(--border-color); border-radius: 12px; overflow: hidden; transition: all 0.3s ease; }
+.photo-card:hover { transform: translateY(-5px); border-color: var(--accent-color); box-shadow: 0 10px 20px rgba(59, 130, 246, 0.1); }
+.photo-card img { width: 100%; aspect-ratio: 7 / 5; object-fit: contain; background: white; display: block; border-bottom: 1px solid var(--border-color); }
+.photo-card figcaption { padding: 14px 16px; }
+.photo-card h3 { font-size: 1.05rem; color: var(--primary-color); margin-bottom: 4px; }
+.photo-card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0; }
+               
