@@ -139,4 +139,4 @@ a:focus-visible, button:focus-visible, .submit-btn:focus-visible { outline: 3px 
 .photo-card figcaption { padding: 14px 16px; }
 .photo-card h3 { font-size: 1.05rem; color: var(--primary-color); margin-bottom: 4px; }
 .photo-card p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0; }
-                
+               
